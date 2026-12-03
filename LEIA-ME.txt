@@ -1,0 +1,18 @@
+PROJETO EX - MISSAO GALACTICA
+
+Estrutura do projeto:
+- src/Main.java: inicia o programa e encaminha o menu
+- src/ui: entrada, mensagens e formatacao das listas
+- src/dados: arquivo do cadastro e geracao dos dados da corrida
+- src/modelo: tripulante, estatisticas e resultado de cada medicao
+- src/algoritmos: BubbleSort, InsertionSort e QuickSort
+- src/relatorios: Grande Corrida e suas tabelas
+
+Para compilar (PowerShell, na pasta do projeto):
+  $fontes = Get-ChildItem -Recurse src -Filter *.java | ForEach-Object FullName
+  javac -encoding UTF-8 -d out $fontes
+
+Para executar:
+  java -cp out Main
+
+O arquivo tripulantes.txt deve ficar na raiz do projeto. O programa cria a base inicial se o arquivo estiver ausente ou sem registros validos.

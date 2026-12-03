@@ -1,0 +1,50 @@
+50318842;Zibo Zumbido;Marte;Piloto
+21004571;Quark Quarkinho;Marte;Engenheiro de dobra
+38820019;Lumi Lunar;Júpiter;Navegadora
+12093355;Gloop Gelatina;Plutão;Cozinheiro espacial
+77410028;Cometa Clotilde;Vênus;Astrônoma
+45001276;Pixel Pulsar;Mercúrio;Técnica de antenas
+63390114;Vovó Vortex;Vega;Comandante
+29981530;Plim Plutônico;Plutão;Médico de bordo
+84120967;Fafá Foguete;Vênus;Mecânica
+16672043;Nebulosa Nina;Netuno;Cartógrafa
+57033218;Orbi Orbital;Saturno;Piloto reserva
+33450981;Tico Telescópio;Marte;Observador
+90215574;Jujuba Jupiteriana;Júpiter;Botânica
+41127730;Kiko Kepler;Kepler;Cientista
+72208815;Zuzu Zigue-Zague;Órion;Acrobata gravitacional
+25560349;Mimi Meteoro;Urano;Comunicações
+68873002;Astro Astrolábio;Sírius;Navegador
+19940278;Bolota Buraco-Negro;Andrômeda;Guardião da despensa
+54417763;Tchuca Titânica;Saturno;Faxineira estelar
+80031496;Gugu Galáxia;Vega;Músico de bordo
+27754524;Andrey Robótico;Marte;Piloto
+27041872;Pedro Estelar;Júpiter;Engenheiro de dobra
+11771026;Luiz Espacial;Plutão;Navegador
+44581405;Arthur Alienígena;Vênus;Cozinheiro espacial
+22937626;Thomas Estrelas;Mercúrio;Astrônomo
+48805538;Marcelo Lunar;Vega;Técnico de antenas
+40526568;Gastão Cometa;Netuno;Comandante
+55334239;Bianca Marciana;Saturno;Médico de bordo
+42304665;Virginia Nebulosa;Kepler;Mecânico
+55295372;Renan Galáctico;Órion;Cartógrafo
+61395919;Weslley Zodíaco;Urano;Cientista
+77917291;Matheus Meteorito;Sírius;Comunicações
+26147716;Heitor Laser;Andrômeda;Observador
+30436142;Murilo Binário;Terra;Botânico
+32361054;Gabriela Telepática;Marte;Músico de bordo
+10778888;Maria Galáxias;Júpiter;Piloto
+44071490;João Sorridente;Plutão;Engenheiro de dobra
+58873503;Sarah Cósmica;Vênus;Navegador
+64209713;Henrique Disco;Mercúrio;Cozinheiro espacial
+49235578;Pablo Saturno;Vega;Astrônomo
+94498441;Rodrigo Plutão;Netuno;Técnico de antenas
+73815238;Fabiana Nebulosa;Saturno;Comandante
+49276541;Michele Gravidade;Kepler;Médico de bordo
+29985259;Yasmin Negro;Órion;Mecânico
+85964568;Israel Cósmico;Urano;Cartógrafo
+37553669;Eduardo Turbina;Sírius;Cientista
+15101273;Adriana Asteroide;Andrômeda;Comunicações
+75141480;Victor Pulsar;Terra;Observador
+90327053;Priscila Jato;Marte;Botânico
+92899475;Valquíria Marte;Júpiter;Músico de bordo
